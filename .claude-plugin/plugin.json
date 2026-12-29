@@ -1,0 +1,9 @@
+{
+  "name": "dev-workflow-plugin",
+  "displayName": "Dev Workflow",
+  "version": "1.0.0",
+  "description": "Clean 10-step software workflow with commands, playbooks, reviewers, and checklists.",
+  "commands": "./commands",
+  "skills": "./skills",
+  "agents": "./agents"
+}

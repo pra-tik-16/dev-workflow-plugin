@@ -1,0 +1,6 @@
+{
+  "name": "dev-workflow-plugin",
+  "version": "1.0.0",
+  "description": "Clean 10-step software workflow with commands, playbooks, reviewers, and checklists.",
+  "contextFileName": "GEMINI.md"
+}
