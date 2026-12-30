@@ -1,9 +1,11 @@
 {
   "name": "dev-workflow-plugin",
-  "displayName": "Dev Workflow",
   "version": "1.0.0",
   "description": "Clean 10-step software workflow with commands, playbooks, reviewers, and checklists.",
-  "commands": "./commands",
-  "skills": "./skills",
-  "agents": "./agents"
+  "author": {
+    "name": "Pratik Suresh Nalawade",
+    "url": "https://github.com/pra-tik-16"
+  },
+  "repository": "https://github.com/pra-tik-16/dev-workflow-plugin",
+  "license": "MIT"
 }
