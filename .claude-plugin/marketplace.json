@@ -1,0 +1,13 @@
+{
+  "name": "dev-workflow-marketplace",
+  "owner": {
+    "name": "Pratik Suresh Nalawade"
+  },
+  "plugins": [
+    {
+      "name": "dev-workflow-plugin",
+      "source": "./",
+      "description": "Clean 10-step software workflow with commands, playbooks, reviewers, and checklists."
+    }
+  ]
+}
